@@ -1,0 +1,14 @@
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\bin\Debug\net10.0\dia4_eventos.exe
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\bin\Debug\net10.0\dia4_eventos.deps.json
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\bin\Debug\net10.0\dia4_eventos.runtimeconfig.json
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\bin\Debug\net10.0\dia4_eventos.dll
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\bin\Debug\net10.0\dia4_eventos.pdb
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\obj\Debug\net10.0\dia4_eventos.GeneratedMSBuildEditorConfig.editorconfig
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\obj\Debug\net10.0\dia4_eventos.AssemblyInfoInputs.cache
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\obj\Debug\net10.0\dia4_eventos.AssemblyInfo.cs
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\obj\Debug\net10.0\dia4_eventos.csproj.CoreCompileInputs.cache
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\obj\Debug\net10.0\dia4_eventos.dll
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\obj\Debug\net10.0\refint\dia4_eventos.dll
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\obj\Debug\net10.0\dia4_eventos.pdb
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\obj\Debug\net10.0\dia4_eventos.genruntimeconfig.cache
+D:\BOOTCAMPS\Bootcamp1\Día4\dia4_eventos\obj\Debug\net10.0\ref\dia4_eventos.dll
